@@ -1,0 +1,27 @@
+[
+    {
+        "name": "Lazar Simic",
+        "age": 24,
+        "gander": "male"
+    },
+    {
+        "name": "Luka Nikolic",
+        "age": 18,
+        "gander": "male"
+    },
+    {
+        "name": "Nikolina Stevic",
+        "age": 22,
+        "gander": "female"
+    },
+    {
+        "name": "Petar Simic",
+        "age": 30,
+        "gander": "male"
+    },
+    {
+        "name": "Petar Simic",
+        "age": 30,
+        "gander": "male"
+    }
+]
